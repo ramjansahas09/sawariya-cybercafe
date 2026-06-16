@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sawariya Cyber Cafe | Chittorgarh</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f5f7fa;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+/* Navbar */
+
+nav{
+background:#001f3f;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-size:30px;
+font-weight:bold;
+color:#FFD700;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:30px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-size:17px;
+transition:.4s;
+}
+
+nav ul li a:hover{
+color:#FFD700;
+}
+
+/* Hero Section */
+
+.hero{
+
+height:100vh;
+
+background:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url("https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1600");
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero-content h1{
+font-size:70px;
+color:#FFD700;
+}
+
+.hero-content h2{
+font-size:30px;
+margin-top:15px;
+}
+
+.hero-content p{
+margin-top:20px;
+font-size:20px;
+line-height:35px;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:15px 35px;
+background:#25D366;
+color:white;
+text-decoration:none;
+font-size:20px;
+border-radius:50px;
+transition:.5s;
+}
+
+.btn:hover{
+background:#128C7E;
+transform:scale(1.1);
+}
+
+.call-btn{
+background:#ff9800;
+margin-left:15px;
+}
+
+.call-btn:hover{
+background:#e68900;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+SAWARIYA CYBER CAFE
+</div>
+
+<ul>
+
+<li><a href="#">Home</a></li>
+
+<li><a href="#services">Services</a></li>
+
+<li><a href="#about">About</a></li>
+
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>SAWARIYA CYBER CAFE</h1>
+
+<h2>Chittorgarh, Rajasthan</h2>
+
+<p>
+
+All Online Services Available
+
+<br><br>
+
+🚚 Home Delivery Available For All Services
+
+</p>
+
+<a href="https://wa.me/919783996344?text=Hello%20Sawariya%20Cyber%20Cafe" class="btn">
+
+WhatsApp Now
+
+</a>
+
+<a href="tel:+919783996344" class="btn call-btn">
+
+Call Now
+
+</a>
+
+</div>
+
+</section>
+
+<style>
+
+.section-title{
+text-align:center;
+font-size:50px;
+color:#001f3f;
+margin-top:80px;
+margin-bottom:50px;
+}
+
+#services{
+padding:50px 8%;
+background:#f8f9fa;
+}
+
+.service-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:30px;
+}
+
+.service-card{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0px 5px 20px rgba(0,0,0,.15);
+transition:.5s;
+}
+
+.service-card:hover{
+transform:translateY(-10px);
+}
+
+.service-card h3{
+color:#001f3f;
+margin-bottom:20px;
+font-size:28px;
+}
+
+.service-card ul{
+list-style:none;
+}
+
+.service-card ul li{
+padding:8px 0;
+font-size:18px;
+}
+
+</style>
+
+<section id="services">
+
+<h1 class="section-title">
+Our Services
+</h1>
+
+<div class="service-container">
+
+<div class="service-card">
+
+<h3>💳 Loan Services</h3>
+
+<ul>
+
+<li>✔ Personal Loan</li>
+
+<li>✔ Business Loan</li>
+
+<li>✔ Group Loan</li>
+
+</ul>
+
+</div>
+
+<div class="service-card">
+
+<h3>🛡 Insurance Services</h3>
+
+<ul>
+
+<li>✔ Vehicle Insurance</li>
+
+<li>✔ Health Insurance</li>
+
+<li>✔ Life Insurance</li>
+
+</ul>
+
+</div>
+
+<div class="service-card">
+
+<h3>🏦 Banking Services</h3>
+
+<ul>
+
+<li>✔ Bank Account Opening</li>
+
+<li>✔ Money Transfer</li>
+
+<li>✔ AEPS Services</li>
+
+<li>✔ Mini Statement</li>
+
+<li>✔ Balance Enquiry</li>
+
+</ul>
+
+</div>
+
+<div class="service-card">
+
+<h3>🚗 Vehicle Services</h3>
+
+<ul>
+
+<li>✔ Driving License</li>
+
+<li>✔ RC Transfer</li>
+
+<li>✔ FASTag Installation</li>
+
+<li>✔ PUC Certificate</li>
+
+<li>✔ Vehicle Ownership Transfer</li>
+
+</ul>
+
+</div>
+
+<div class="service-card">
+
+<h3>📑 Tax Services</h3>
+
+<ul>
+
+<li>✔ TDS Return Filing</li>
+
+<li>✔ Income Tax Return (ITR)</li>
+
+<li>✔ GST Services</li>
+
+</ul>
+
+</div>
+
+<div class="service-card">
+
+<h3>🪪 Card Services</h3>
+
+<ul>
+
+<li>✔ Aadhaar Card</li>
+
+<li>✔ Jan Aadhaar Card</li>
+
+<li>✔ PAN Card</li>
+
+<li>✔ Voter ID Card</li>
+
+<li>✔ Ration Card</li>
+
+<li>✔ Labour Card</li>
+
+<li>✔ NFSA Apply</li>
+
+</ul>
+
+</div>
+
+<div class="service-card">
+
+<h3>🏛 Government Services</h3>
+
+<ul>
+
+<li>✔ PF Withdrawal</li>
+
+<li>✔ Ayushman Card</li>
+
+<li>✔ Income Certificate</li>
+
+<li>✔ Caste Certificate</li>
+
+<li>✔ Domicile Certificate</li>
+
+<li>✔ Birth Certificate</li>
+
+<li>✔ Death Certificate</li>
+
+</ul>
+
+</div>
+
+<div class="service-card">
+
+<h3>🌐 Other Online Services</h3>
+
+<ul>
+
+<li>✔ Online Form Filling</li>
+
+<li>✔ Passport Services</li>
+
+<li>✔ Railway Ticket Booking</li>
+
+<li>✔ Bus Ticket Booking</li>
+
+<li>✔ Flight Ticket Booking</li>
+
+<li>✔ Other Online Services</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<style>
+
+.about-section{
+padding:80px 8%;
+background:white;
+}
+
+.about-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+gap:40px;
+align-items:center;
+}
+
+.about-box{
+background:#ffffff;
+padding:35px;
+border-radius:20px;
+box-shadow:0px 5px 20px rgba(0,0,0,.15);
+transition:.5s;
+}
+
+.about-box:hover{
+transform:translateY(-10px);
+}
+
+.about-box h2{
+color:#001f3f;
+margin-bottom:20px;
+font-size:35px;
+}
+
+.about-box p{
+font-size:18px;
+line-height:35px;
+color:#555;
+}
+
+.delivery{
+margin-top:50px;
+padding:50px;
+background:linear-gradient(135deg,#ff9800,#ff5722);
+color:white;
+text-align:center;
+border-radius:20px;
+box-shadow:0px 5px 20px rgba(0,0,0,.2);
+}
+
+.delivery h1{
+font-size:50px;
+}
+
+.delivery p{
+font-size:22px;
+margin-top:20px;
+line-height:40px;
+}
+
+.owner-box{
+margin-top:50px;
+background:#001f3f;
+color:white;
+padding:40px;
+border-radius:20px;
+text-align:center;
+}
+
+.owner-box h2{
+color:#FFD700;
+margin-bottom:20px;
+}
+
+.owner-box p{
+font-size:22px;
+line-height:40px;
+}
+
+.group-box{
+margin-top:50px;
+background:white;
+padding:40px;
+text-align:center;
+border-radius:20px;
+box-shadow:0px 5px 20px rgba(0,0,0,.15);
+}
+
+.group-btn{
+display:inline-block;
+margin-top:25px;
+padding:15px 35px;
+background:#25D366;
+color:white;
+text-decoration:none;
+font-size:20px;
+border-radius:50px;
+transition:.5s;
+}
+
+.group-btn:hover{
+background:#128C7E;
+}
+
+</style>
+
+<section class="about-section" id="about">
+
+<div class="about-container">
+
+<div class="about-box">
+
+<h2>About Sawariya Cyber Cafe</h2>
+
+<p>
+
+Sawariya Cyber Cafe is a trusted online service center in Chittorgarh, Rajasthan.
+
+We provide all types of Government, Banking, Insurance, Loan and Online Services.
+
+Customer satisfaction and fast service are our top priorities.
+
+</p>
+
+</div>
+
+<div class="about-box">
+
+<h2>Why Choose Us?</h2>
+
+<p>
+
+✔ Trusted Services<br>
+
+✔ Fast Processing<br>
+
+✔ Affordable Charges<br>
+
+✔ Experienced Support<br>
+
+✔ All Services Under One Roof<br>
+
+✔ Home Delivery Available
+
+</p>
+
+</div>
+
+</div>
+
+<div class="delivery">
+
+<h1>🚚 HOME DELIVERY AVAILABLE</h1>
+
+<p>
+
+All Services Available At Your Doorstep
+
+<br><br>
+
+Save Your Time - We Serve At Home
+
+</p>
+
+</div>
+
+<div class="owner-box">
+
+<h2>Owner Details</h2>
+
+<p>
+
+👤 Owner Name : Ramnarayan
+
+<br>
+
+📞 Mobile No : 9783996344
+
+<br>
+
+💬 WhatsApp No : 9783996344
+
+<br>
+
+📍 Location : Chittorgarh, Rajasthan
+
+</p>
+
+</div>
+
+<div class="group-box">
+
+<h2>📢 Join Our WhatsApp Group</h2>
+
+<p>
+
+Get Latest Updates About Online Services and Government Schemes
+
+</p>
+
+<a href="https://chat.whatsapp.com/CN1Iau2bWD47VCVuexw0g3"
+
+target="_blank"
+
+class="group-btn">
+
+Join WhatsApp Group
+
+</a>
+
+</div>
+
+</section>
+
+<style>
+
+/* Contact Section */
+
+#contact{
+padding:80px 8%;
+background:#f5f7fa;
+}
+
+.contact-title{
+text-align:center;
+font-size:50px;
+color:#001f3f;
+margin-bottom:50px;
+}
+
+.contact-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+gap:40px;
+}
+
+.contact-box{
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0px 5px 20px rgba(0,0,0,.15);
+}
+
+.contact-box h2{
+color:#001f3f;
+margin-bottom:25px;
+}
+
+.contact-box p{
+font-size:20px;
+line-height:40px;
+}
+
+.contact-form input,
+.contact-form textarea{
+
+width:100%;
+padding:15px;
+margin-bottom:20px;
+border:none;
+outline:none;
+background:#f2f2f2;
+border-radius:10px;
+font-size:17px;
+
+}
+
+.contact-form button{
+
+padding:15px 40px;
+background:#001f3f;
+color:white;
+border:none;
+font-size:18px;
+border-radius:50px;
+cursor:pointer;
+transition:.5s;
+
+}
+
+.contact-form button:hover{
+background:#FFD700;
+color:black;
+}
+
+/* Footer */
+
+footer{
+background:#001f3f;
+color:white;
+padding:50px 8%;
+text-align:center;
+}
+
+footer h2{
+color:#FFD700;
+font-size:40px;
+margin-bottom:20px;
+}
+
+footer p{
+font-size:18px;
+line-height:35px;
+}
+
+.social-icons{
+
+margin-top:25px;
+
+}
+
+.social-icons a{
+
+display:inline-block;
+width:50px;
+height:50px;
+line-height:50px;
+background:white;
+color:#001f3f;
+border-radius:50%;
+font-size:22px;
+margin:10px;
+transition:.5s;
+
+}
+
+.social-icons a:hover{
+background:#FFD700;
+transform:translateY(-10px);
+}
+
+/* Floating Buttons */
+
+.whatsapp-btn{
+
+position:fixed;
+bottom:20px;
+right:20px;
+width:65px;
+height:65px;
+background:#25D366;
+color:white;
+border-radius:50%;
+line-height:65px;
+text-align:center;
+font-size:32px;
+text-decoration:none;
+box-shadow:0px 5px 15px rgba(0,0,0,.3);
+z-index:999;
+}
+
+.call-btn2{
+
+position:fixed;
+bottom:100px;
+right:20px;
+width:65px;
+height:65px;
+background:#ff9800;
+color:white;
+border-radius:50%;
+line-height:65px;
+text-align:center;
+font-size:30px;
+text-decoration:none;
+box-shadow:0px 5px 15px rgba(0,0,0,.3);
+z-index:999;
+}
+
+</style>
+
+
+<section id="contact">
+
+<h1 class="contact-title">
+Contact Us
+</h1>
+
+<div class="contact-container">
+
+<div class="contact-box">
+
+<h2>Contact Details</h2>
+
+<p>
+
+👤 Owner : Ramnarayan
+
+<br>
+
+📞 Mobile : 9783996344
+
+<br>
+
+💬 WhatsApp : 9783996344
+
+<br>
+
+📍 Address : Chittorgarh, Rajasthan
+
+<br>
+
+🚚 Home Delivery Available
+
+</p>
+
+</div>
+
+
+<div class="contact-box">
+
+<h2>Send Message</h2>
+
+<form class="contact-form">
+
+<input type="text" placeholder="Your Name">
+
+<input type="number" placeholder="Mobile Number">
+
+<textarea rows="5" placeholder="Your Message"></textarea>
+
+<button type="submit">
+
+Send Message
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<h2>SAWARIYA CYBER CAFE</h2>
+
+<p>
+
+Your Trusted Online Service Center
+
+<br>
+
+All Online Services Available
+
+<br>
+
+🚚 Home Delivery Available For All Services
+
+</p>
+
+<div class="social-icons">
+
+<a href="https://wa.me/919783996344">
+
+<i class="fab fa-whatsapp"></i>
+
+</a>
+
+</div>
+
+<p>
+
+© 2026 Sawariya Cyber Cafe | Chittorgarh, Rajasthan
+
+</p>
+
+</footer>
+
+
+<a href="https://wa.me/919783996344?text=Hello%20Sawariya%20Cyber%20Cafe"
+
+class="whatsapp-btn">
+
+<i class="fab fa-whatsapp"></i>
+
+</a>
+
+
+<a href="tel:+919783996344"
+
+class="call-btn2">
+
+<i class="fas fa-phone"></i>
+
+</a>
+
+</body>
+</html>
+
